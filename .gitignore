@@ -1,0 +1,8 @@
+# Οι αποδείξεις και οι αναφορές δεν ανεβαίνουν ποτέ στο git.
+logistirio/apodeixeis/*
+!logistirio/apodeixeis/README.md
+logistirio/anafores/
+
+# Αρχεία συστήματος
+.DS_Store
+Thumbs.db
